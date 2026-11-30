@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-29T16:40:02Z",
+    "lastUpdated": "2026-11-30T01:45:27Z",
     "version": 4,
     "seenVacancyIds": [
       "VAC2000059707",
@@ -19,7 +19,7 @@
       "category": "Consulting",
       "closingDate": null,
       "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000061779",
-      "firstSeen": "2026-11-29"
+      "firstSeen": "2026-11-30"
     }
   ],
   "companies": [
@@ -145,7 +145,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-11-29T16:39:49Z",
+        "checkedAt": "2026-11-30T01:45:12Z",
         "reachable": false,
         "httpStatus": 403,
         "mentions": 0,
@@ -302,7 +302,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-11-29T16:39:50Z",
+        "checkedAt": "2026-11-30T01:45:13Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 5,
@@ -381,7 +381,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-11-29T16:39:53Z",
+        "checkedAt": "2026-11-30T01:45:16Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 82,
@@ -511,7 +511,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-11-29T16:39:54Z",
+        "checkedAt": "2026-11-30T01:45:17Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 64,
@@ -607,7 +607,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-11-29T16:39:55Z",
+        "checkedAt": "2026-11-30T01:45:19Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 54,
