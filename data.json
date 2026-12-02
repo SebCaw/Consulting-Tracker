@@ -207,13 +207,13 @@
           "duration": null,
           "customerFacing": "core",
           "nameConfidence": "official",
-          "sourceUrl": "https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/Enterprise-Applications-Consulting-Brightstart-Business-Technology-Sales-Service/25188",
+          "sourceUrl": "https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/Enterprise-Applications-Consulting-Business-Technology-Sales-Service/25188",
           "status": "open",
-          "closingDate": "2026-10-12",
-          "applyUrl": "https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/Enterprise-Applications-Consulting-Brightstart-Business-Technology-Sales-Service/25188",
+          "closingDate": null,
+          "applyUrl": "https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/Enterprise-Applications-Consulting-Business-Technology-Sales-Service/25188",
           "govVacancyId": null,
           "firstSeen": "2026-09-28",
-          "lastSeen": "2026-09-28"
+          "lastSeen": "2026-12-02"
         },
         {
           "id": "deloitte_ea_cs",
@@ -224,13 +224,13 @@
           "duration": null,
           "customerFacing": "core",
           "nameConfidence": "official",
-          "sourceUrl": "https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/x/25180",
+          "sourceUrl": "https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/Enterprise-Applications-Consulting-Computer-Systems-Sales-Service/25180",
           "status": "open",
-          "closingDate": "2026-10-12",
-          "applyUrl": "https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/x/25180",
+          "closingDate": null,
+          "applyUrl": "https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/Enterprise-Applications-Consulting-Computer-Systems-Sales-Service/25180",
           "govVacancyId": null,
           "firstSeen": "2026-09-28",
-          "lastSeen": "2026-09-28"
+          "lastSeen": "2026-12-02"
         },
         {
           "id": "deloitte_bt_cp",
@@ -242,9 +242,9 @@
           "customerFacing": "client",
           "nameConfidence": "official",
           "sourceUrl": "https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/x/25179",
-          "status": "open",
-          "closingDate": "2026-10-12",
-          "applyUrl": "https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/x/25179",
+          "status": "closed",
+          "closingDate": null,
+          "applyUrl": null,
           "govVacancyId": null,
           "firstSeen": "2026-09-28",
           "lastSeen": "2026-09-28"
@@ -258,13 +258,13 @@
           "duration": null,
           "customerFacing": "client",
           "nameConfidence": "official",
-          "sourceUrl": "https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/x/25094",
+          "sourceUrl": "https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/Business-Transformation-Consulting-Human-Capital/25094",
           "status": "open",
-          "closingDate": "2026-10-12",
-          "applyUrl": "https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/x/25094",
+          "closingDate": null,
+          "applyUrl": "https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/Business-Transformation-Consulting-Human-Capital/25094",
           "govVacancyId": null,
           "firstSeen": "2026-09-28",
-          "lastSeen": "2026-09-28"
+          "lastSeen": "2026-12-02"
         },
         {
           "id": "deloitte_exec_reward",
@@ -276,9 +276,9 @@
           "customerFacing": "client",
           "nameConfidence": "official",
           "sourceUrl": "https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/x/24934",
-          "status": "open",
-          "closingDate": "2026-10-12",
-          "applyUrl": "https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/x/24934",
+          "status": "closed",
+          "closingDate": null,
+          "applyUrl": null,
           "govVacancyId": null,
           "firstSeen": "2026-09-28",
           "lastSeen": "2026-09-28"
@@ -293,9 +293,9 @@
           "customerFacing": "internal",
           "nameConfidence": "official",
           "sourceUrl": "https://apply.deloitte.co.uk/UKEarlyCareers",
-          "status": "open",
-          "closingDate": "2026-10-12",
-          "applyUrl": "https://apply.deloitte.co.uk/UKEarlyCareers",
+          "status": "closed",
+          "closingDate": null,
+          "applyUrl": null,
           "govVacancyId": null,
           "firstSeen": "2026-09-28",
           "lastSeen": "2026-09-28"
@@ -372,12 +372,29 @@
           "customerFacing": "internal",
           "nameConfidence": "official",
           "sourceUrl": "https://talents.studysmarter.co.uk/companies/ey/degree-apprenticeship-in-digital-technology-technology-consulting-september-2026-intake-13376491/",
-          "status": "not_open",
+          "status": "closed",
           "closingDate": null,
           "applyUrl": null,
           "govVacancyId": null,
           "firstSeen": null,
           "lastSeen": null
+        },
+        {
+          "id": "ey_pmde",
+          "name": "Degree Apprenticeship in Project Management and Digital Enablement - Consulting Service Delivery",
+          "standard": "Level 6",
+          "location": "Newcastle",
+          "salary": null,
+          "duration": null,
+          "customerFacing": "client",
+          "nameConfidence": "official",
+          "sourceUrl": "https://ukstudents.ey.com/?jobs=%26program%5B%5D%3D34&searchText=apprenticeship",
+          "status": "open",
+          "closingDate": null,
+          "applyUrl": "https://ukstudents.ey.com/?jobs=%26program%5B%5D%3D34&searchText=apprenticeship",
+          "govVacancyId": null,
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-02"
         }
       ],
       "siteCheck": {
