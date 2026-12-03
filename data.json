@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-02T05:17:57Z",
+    "lastUpdated": "2026-12-03T09:43:20Z",
     "version": 4,
     "seenVacancyIds": [
       "VAC2000059707",
@@ -17,9 +17,9 @@
       "location": "Newcastle Upon Tyne (NE1 6QF) and 1 other location",
       "salary": null,
       "category": "Consulting",
-      "closingDate": null,
+      "closingDate": "2027-01-31",
       "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000061779",
-      "firstSeen": "2026-12-02"
+      "firstSeen": "2026-12-03"
     }
   ],
   "companies": [
@@ -145,7 +145,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-02T05:17:42Z",
+        "checkedAt": "2026-12-03T09:43:09Z",
         "reachable": false,
         "httpStatus": 403,
         "mentions": 0,
@@ -302,7 +302,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-02T05:17:43Z",
+        "checkedAt": "2026-12-03T09:43:10Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 5,
@@ -398,7 +398,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-02T05:17:45Z",
+        "checkedAt": "2026-12-03T09:43:12Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 82,
@@ -528,7 +528,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-02T05:17:47Z",
+        "checkedAt": "2026-12-03T09:43:13Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 64,
@@ -624,7 +624,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-02T05:17:48Z",
+        "checkedAt": "2026-12-03T09:43:16Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 54,
