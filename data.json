@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-20T13:59:51Z",
+    "lastUpdated": "2026-12-20T19:44:07Z",
     "version": 4,
     "seenVacancyIds": [
       "VAC2000059707",
@@ -145,7 +145,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-20T13:59:38Z",
+        "checkedAt": "2026-12-20T19:43:56Z",
         "reachable": false,
         "httpStatus": 403,
         "mentions": 0,
@@ -302,7 +302,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-20T13:59:40Z",
+        "checkedAt": "2026-12-20T19:43:57Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 4,
@@ -398,7 +398,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-20T13:59:42Z",
+        "checkedAt": "2026-12-20T19:43:59Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 82,
@@ -528,7 +528,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-20T13:59:43Z",
+        "checkedAt": "2026-12-20T19:44:00Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 64,
@@ -624,7 +624,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-20T13:59:44Z",
+        "checkedAt": "2026-12-20T19:44:01Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 54,
